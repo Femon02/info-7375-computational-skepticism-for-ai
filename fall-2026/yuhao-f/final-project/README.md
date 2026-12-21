@@ -9,9 +9,9 @@ run. The model is called through `claude -p` (no API key anywhere in the code).
 | Repository | https://github.com/Femon02/checkedsql |
 | Contribution branch | `contrib/yuhao-f-validation-harness` |
 | Pull request | https://github.com/Femon02/checkedsql/pull/1 |
-| Final commit | `59bceceda58e39a6d022333bf883d7d306c9f0e1` |
+| Final commit | `a7df8a527e83bfcf36c1f0c1cd29ee65135bceb9` |
 | Portfolio piece | https://github.com/Femon02/checkedsql/blob/contrib/yuhao-f-validation-harness/docs/CASE-STUDY.md |
-| Video (3–6 min, with an uncut live terminal segment) | [checkedsql-final-video.mp4](checkedsql-final-video.mp4) (3:50, 1080p) |
+| Video (3–6 min, with an uncut live terminal segment) | [checkedsql-final-video.mp4](checkedsql-final-video.mp4) (3:15, 1080p) |
 
 ## Where the graded pieces are (in the repository)
 
